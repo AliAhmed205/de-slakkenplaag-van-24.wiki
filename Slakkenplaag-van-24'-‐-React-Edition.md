@@ -5,6 +5,7 @@ Since I'm always looking to improve my skills, I decided to migrate my static HT
 
 <img width="15" src="https://github.com/user-attachments/assets/8094b387-3d32-46d8-ab53-1e94ca451a2a" alt="info"> for a more detailed progress, visit the react-repo of this project
 
+https://github.com/AliAhmed205/De-Slakkenplaag/commits/main/
 
 
 <img src="https://github.com/user-attachments/assets/e20d8b48-d97c-49e4-b9aa-8081e2bb1555" alt="Commits react">
